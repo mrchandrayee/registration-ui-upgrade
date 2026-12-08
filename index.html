@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8fc"><title>Registration UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="episode"><span>EPISODE - 2</span><h1>REGISTRATION UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+
+  <section class="demo basic-demo">
+    <h2>BASIC REGISTRATION UI</h2>
+    <div class="basic-card">
+      <aside class="basic-art"><img src="assets/basic-art.jpg" alt="Registration illustration"></aside>
+      <form class="basic-form register-form" id="basicForm" novalidate>
+        <h3>Create your account</h3><p class="intro">Complete these easy steps to register your account.</p>
+        <div class="field"><label for="b-name">Full Name</label><input id="b-name" name="name" type="text" placeholder="Full Name" autocomplete="name" required><small class="error"></small></div>
+        <div class="field"><label for="b-email">Email Address</label><input id="b-email" name="email" type="email" placeholder="Email Address" autocomplete="email" required><small class="error"></small></div>
+        <div class="field password-field"><label for="b-password">Password</label><div class="password-wrap"><input id="b-password" name="password" type="password" placeholder="Password" autocomplete="new-password" required minlength="8"><button class="eye" type="button" data-toggle="b-password" aria-label="Show password">◉</button></div><small class="error"></small></div>
+        <div class="field password-field"><label for="b-confirm">Confirm Password</label><div class="password-wrap"><input id="b-confirm" name="confirm" type="password" placeholder="Confirm Password" autocomplete="new-password" required><button class="eye" type="button" data-toggle="b-confirm" aria-label="Show confirm password">◉</button></div><small class="error"></small></div>
+        <label class="terms"><input type="checkbox" required> <span>I agree to the <a href="#terms">Terms &amp; Conditions</a></span></label>
+        <button class="submit basic-submit" type="submit">Create Account</button>
+        <p class="signin">Already have an account? <a href="#signin">Sign In</a></p>
+        <div class="or"><span></span>OR<span></span></div>
+        <div class="social"><button type="button" class="social-btn" data-provider="Google"><b class="google">G</b></button><button type="button" class="social-btn" data-provider="Apple"><b class="apple">●</b></button></div>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="demo premium-demo">
+    <h2>PREMIUM REGISTRATION UI</h2>
+    <div class="premium-card">
+      <aside class="premium-art">
+        <div class="art-copy"><h3>Get Started With Us</h3><p>Create your account and start<br>your journey.</p></div>
+        <img class="art-image" src="assets/registration-art.jpg" alt="People using a registration app illustration">
+      </aside>
+      <form class="premium-form register-form" id="premiumForm" novalidate>
+        <h3>Create your account</h3><p class="intro">Complete these easy steps to register your account.</p>
+        <div class="social premium-social"><button type="button" class="social-btn" data-provider="Google"><b class="google">G</b> Sign up with Google</button><button type="button" class="social-btn" data-provider="Apple"><b class="apple">●</b> Sign up with Apple</button></div>
+        <div class="or"><span></span>OR<span></span></div>
+        <div class="field"><input id="p-name" name="name" type="text" placeholder=" " autocomplete="name" required><label for="p-name">Full Name</label><small class="error"></small></div>
+        <div class="field"><input id="p-email" name="email" type="email" placeholder=" " autocomplete="email" required><label for="p-email">Email Address</label><small class="error"></small></div>
+        <div class="field password-field"><input id="p-password" name="password" type="password" placeholder=" " autocomplete="new-password" required minlength="8"><label for="p-password">Password</label><button class="eye" type="button" data-toggle="p-password" aria-label="Show password">◉</button><small class="error"></small></div>
+        <div class="field password-field"><input id="p-confirm" name="confirm" type="password" placeholder=" " autocomplete="new-password" required><label for="p-confirm">Confirm Password</label><button class="eye" type="button" data-toggle="p-confirm" aria-label="Show confirm password">◉</button><small class="error"></small></div>
+        <label class="terms"><input type="checkbox" required> <span>I agree to the <a href="#terms">Terms &amp; Conditions</a></span></label>
+        <button class="submit premium-submit" type="submit">Sign Up</button>
+        <p class="signin">Already have an account? <a href="#signin">Sign In</a></p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer><strong>FOLLOW FOR MORE<br>UI INSPIRATION</strong><span>NEXT EPISODE</span><b>FORGOT PASSWORD &amp;<br>OTP VERIFICATION UI UPGRADE</b></footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
